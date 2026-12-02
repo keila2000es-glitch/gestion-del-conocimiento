@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Blog académico sobre gestión del conocimiento, innovación y transformación institucional en la Universidad del Valle.">
+<meta name="theme-color" content="#10264b">
+<title>Univalle | Conocimiento que transforma</title>
+<!-- Se marca que JavaScript está activo para habilitar las animaciones de entrada (sin JS el contenido se ve completo). -->
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/styles.css">
+<noscript><style>.panel{display:block!important;margin-bottom:40px}.acc-panel{grid-template-rows:1fr!important;visibility:visible!important}.step-pane{display:block!important}.stepper-nav{display:none}.bar i{width:calc(var(--v)*1%)!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div id="progress" aria-hidden="true"><span></span></div>
+
+<!-- ===================== CABECERA ===================== -->
+<header class="hero" id="top">
+  <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
+  <div class="topline"><span>Especialización en Gerencia de Proyectos · UNIMINUTO</span><span>Gerencia del Conocimiento y la Tecnología · Grupo 9</span></div>
+  <div class="brand">
+    <div>
+      <div class="eyebrow">Universidad del Valle · Gestión del conocimiento</div>
+      <h1>Conocimiento<br><span class="l2">que transforma</span></h1>
+      <p class="sub">Una mirada práctica a los saberes institucionales, la innovación y las oportunidades para fortalecer la gestión académica de una universidad que aprende, comparte y evoluciona.</p>
+      <div class="hero-actions">
+        <button class="btn" type="button" data-scroll="#contenido">Explorar el blog <span aria-hidden="true">↓</span></button>
+        <button class="btn ghost" type="button" data-modal="m-kai">Conoce a KAI</button>
+      </div>
+    </div>
+    <div class="kai-stage">
+      <!-- Imagen original de KAI. Ver assets/img/LEEME.txt para colocar el archivo. -->
+      <button class="kai-hero" id="kaiHero" type="button" aria-label="Toca a KAI para recibir un consejo">
+        <img class="kai-img" data-kai src="assets/img/mascota_colibri.png" alt="Colibrí robótico, mascota del blog, símbolo de agilidad, transformación y conocimiento" width="400" height="400">
+        <span class="hint" aria-hidden="true">Toca a KAI ✨</span>
+      </button>
+      <div class="kai-bubble hero-b" id="heroBubble" role="status" aria-live="polite"><span class="who">KAI</span><span class="txt"></span><button class="x" type="button" aria-label="Cerrar mensaje">×</button></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== NAVEGACIÓN (6 pestañas) ===================== -->
+<nav class="tabs" aria-label="Navegación principal"><div class="navinner" role="tablist" aria-label="Secciones del blog">
+  <button class="tab" role="tab" id="tab-inicio" aria-controls="inicio" aria-selected="true" data-tab="inicio"><span class="n"><b>0</b></span>Inicio</button>
+  <button class="tab" role="tab" id="tab-saberes" aria-controls="saberes" aria-selected="false" tabindex="-1" data-tab="saberes" title="¿Qué conocimientos tiene la organización y por qué son importantes?"><span class="n"><b>1</b></span>Conocimientos</button>
+  <button class="tab" role="tab" id="tab-innovar" aria-controls="innovar" aria-selected="false" tabindex="-1" data-tab="innovar" title="¿Cómo puede aprovechar esos conocimientos para innovar?"><span class="n"><b>2</b></span>Innovación</button>
+  <button class="tab" role="tab" id="tab-problemas" aria-controls="problemas" aria-selected="false" tabindex="-1" data-tab="problemas" title="¿Qué problemas puede solucionar mediante el conocimiento y la innovación?"><span class="n"><b>3</b></span>Problemas y soluciones</button>
+  <button class="tab" role="tab" id="tab-beneficios" aria-controls="beneficios" aria-selected="false" tabindex="-1" data-tab="beneficios" title="¿Qué beneficios puede obtener para mejorar su competitividad?"><span class="n"><b>4</b></span>Beneficios</button>
+  <button class="tab" role="tab" id="tab-cambios" aria-controls="cambios" aria-selected="false" tabindex="-1" data-tab="cambios" title="¿Qué cambios positivos se esperan en la organización?"><span class="n"><b>5</b></span>Cambios esperados</button>
+</div></nav>
+
+<main id="contenido">
+
+<!-- ===================== 0. INICIO ===================== -->
+<section id="inicio" class="panel active" role="tabpanel" aria-labelledby="tab-inicio" tabindex="-1">
+  <div class="kicker reveal">Bienvenidos</div>
+  <h2 class="reveal" style="--d:.05s">El conocimiento también construye universidad</h2>
+  <p class="lead reveal" style="--d:.1s">Detrás de cada clase, laboratorio, proyecto de investigación y trabajo con las comunidades existe un activo que impulsa el desarrollo institucional: el conocimiento organizacional.</p>
+  <div class="grid">
+    <article class="card reveal"><div class="icon"><span>📚</span></div><h3>¿De qué trata este blog?</h3><p>Presenta una reflexión sobre los conocimientos que posee la Universidad del Valle y cómo su identificación, conservación, circulación y aplicación pueden fortalecer la gestión académica y la innovación.</p></article>
+    <article class="card reveal" style="--d:.1s"><div class="icon"><span>🎯</span></div><h3>Propósito</h3><p>Conectar la experiencia de las personas y los equipos con soluciones concretas: menos reprocesos, mejores decisiones, aprendizaje colaborativo y calidad académica sostenible.</p></article>
+  </div>
+  <div class="callout reveal"><strong>Enfoque del ejercicio:</strong> Proceso de Formación Integral, subproceso Gestión de los Programas Académicos. La caracterización citada en este blog corresponde a cinco participantes y debe leerse como una aproximación académica, no como una medición oficial de toda la Universidad.</div>
+
+  <div class="panelbox reveal" aria-labelledby="route-h">
+    <h3 id="route-h">Tu recorrido por el blog</h3>
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Secciones exploradas"><span id="routeBar"></span></div>
+    <div class="progress-label" id="routeLabel">0 de 5 secciones exploradas</div>
+    <div class="route" id="route">
+      <button class="route-item" data-goto="saberes" data-route="saberes" type="button">1 · Conocimientos</button>
+      <button class="route-item" data-goto="innovar" data-route="innovar" type="button">2 · Innovación</button>
+      <button class="route-item" data-goto="problemas" data-route="problemas" type="button">3 · Problemas y soluciones</button>
+      <button class="route-item" data-goto="beneficios" data-route="beneficios" type="button">4 · Beneficios</button>
+      <button class="route-item" data-goto="cambios" data-route="cambios" type="button">5 · Cambios esperados</button>
+    </div>
+  </div>
+
+  <h3 class="subtitle reveal">Explora con Kai el conocimiento de Univalle</h3>
+  <div class="grid three">
+    <a class="card clickable reveal" href="#saberes" data-goto="saberes"><span class="num">01</span><h3>Conocimientos de la organización</h3><p>Qué sabe Univalle y por qué esos saberes son importantes.</p></a>
+    <a class="card clickable reveal" style="--d:.07s" href="#innovar" data-goto="innovar"><span class="num">02</span><h3>Conocimiento para innovar</h3><p>Cómo aprovechar los saberes para crear y mejorar soluciones.</p></a>
+    <a class="card clickable reveal" style="--d:.14s" href="#problemas" data-goto="problemas"><span class="num">03</span><h3>Problemas y soluciones</h3><p>Qué dificultades pueden abordarse mediante conocimiento e innovación.</p></a>
+    <a class="card clickable reveal" style="--d:.07s" href="#beneficios" data-goto="beneficios"><span class="num">04</span><h3>Beneficios y competitividad</h3><p>Cómo se fortalece la capacidad institucional y su posicionamiento.</p></a>
+    <a class="card clickable reveal" style="--d:.14s" href="#cambios" data-goto="cambios"><span class="num">05</span><h3>Cambios positivos esperados</h3><p>Qué transformaciones pueden observarse al gestionar mejor el conocimiento.</p></a>
+  </div>
+
+  <div class="mascot-tip reveal">
+    <img class="kai-img" data-kai src="assets/img/mascota_colibri.png" alt="" width="92" height="92">
+    <p><strong>Conoce a KAI, el colibrí del conocimiento.</strong><br>KAI representa agilidad para aprender, transformación para mejorar y conocimiento para conectar ideas. Su lema: <em>“Aprender, compartir y transformar”.</em><br><button class="btn small" type="button" data-modal="m-kai">Más sobre KAI</button></p>
+  </div>
+</section>
+
+<!-- ===================== 1. CONOCIMIENTOS ===================== -->
+<section id="saberes" class="panel" role="tabpanel" aria-labelledby="tab-saberes" tabindex="-1">
+  <div class="meta-row"><span class="kicker">Pregunta 1</span><span class="readtime" data-readtime></span></div>
+  <h2 tabindex="-1">¿Qué conocimientos tiene Univalle y por qué son importantes?</h2>
+  <p class="lead reveal">Cuando pensamos en una universidad pública de gran trayectoria, solemos imaginar aulas llenas, bibliotecas y campus vibrantes. Sin embargo, detrás de ese movimiento diario existe un activo invisible que sostiene cada clase, laboratorio y proyecto comunitario: el conocimiento organizacional. En el caso de la Universidad del Valle (Univalle), fundada en 1945 y acreditada en Alta Calidad, comprender qué saberes posee y por qué resultan vitales permite entender cómo una institución pública logra mantenerse como referente académico y científico en el suroccidente colombiano.</p>
+
+  <div class="grid">
+    <article class="card reveal"><span class="num">1</span><div class="icon"><span>🔬</span></div><h3>Conocimiento científico, tecnológico y de innovación</h3><p>En primer lugar, Univalle resguarda un profundo conocimiento científico, tecnológico y de innovación. A través de sus grupos de investigación, institutos especializados, laboratorios y publicaciones científicas, la institución acumula décadas de experiencia dedicada a analizar y resolver problemáticas reales del territorio en áreas como la salud pública, la ingeniería, el medio ambiente y las ciencias sociales. Este saber es fundamental porque no se queda en el papel: se convierte en evidencia para diseñar políticas públicas, innovar en sectores productivos y responder a los desafíos ambientales y sociales de la región.</p></article>
+    <article class="card reveal" style="--d:.1s"><span class="num">2</span><div class="icon"><span>🎓</span></div><h3>Conocimiento académico, pedagógico y curricular</h3><p>A esto se suma su conocimiento académico, pedagógico y curricular. Diseñar, actualizar y ofrecer decenas de programas de pregrado y posgrado implica dominar metodologías de enseñanza, comprender las transformaciones del mundo laboral y adaptar la formación a nuevas realidades digitales, una apuesta que la propia institución proyecta hacia el concepto de <button class="term" type="button" data-modal="m-u50">Universidad 5.0</button>. La importancia de este conocimiento radica en su impacto directo en la movilidad social, pues permite formar profesionales íntegros y pertinentes sin perder el enfoque de inclusión que caracteriza a la educación superior pública.</p></article>
+    <article class="card reveal"><span class="num">3</span><div class="icon"><span>📋</span></div><h3>Conocimiento normativo y de aseguramiento de la calidad</h3><p>De manera menos visible para el público externo, pero igual de decisiva, la universidad posee un valioso conocimiento normativo y de aseguramiento de la calidad. Se trata de todo el aprendizaje técnico sobre procesos de autoevaluación, renovación de registros calificados y acreditación ante el Ministerio de Educación Nacional y el Consejo Nacional de Acreditación. Cuando este saber se sistematiza y no depende únicamente de la memoria de unas pocas personas, la institución garantiza su excelencia académica en el tiempo, evita reprocesos y protege su prestigio institucional.</p></article>
+    <article class="card reveal" style="--d:.1s"><span class="num">4</span><div class="icon"><span>🌎</span></div><h3>Conocimiento territorial, administrativo y de proyección social</h3><p>Finalmente, existe un conocimiento territorial, administrativo y de proyección social.</p><p>Operar un sistema de regionalización con presencia en distintos municipios del Valle del Cauca y el norte del Cauca, sumado a la gestión de recursos públicos y proyectos de extensión con comunidades, exige entender las dinámicas culturales y económicas de cada localidad. Este saber es indispensable porque democratiza el acceso a la educación superior y conecta la vida universitaria con las necesidades cotidianas de la ciudadanía.</p></article>
+  </div>
+
+  <div class="callout reveal"><p>Al observar el panorama de la educación superior en Santiago de Cali, donde la Universidad del Valle convive con reconocidas instituciones privadas acreditadas como la Pontificia Universidad Javeriana Cali, la Universidad Icesi o la Universidad Autónoma de Occidente, se aprecian dinámicas complementarias. Mientras las universidades privadas suelen destacar por su agilidad administrativa y su cercanía comercial con el sector empresarial, Univalle marca la diferencia gracias a su <span class="hl">cobertura masiva con vocación incluyente</span>, su <span class="hl">amplitud disciplinar</span> —que abarca desde las artes y las humanidades hasta las ciencias de la salud y las ingenierías—, su <span class="hl">volumen de producción científica</span> y su <span class="hl">despliegue regional</span>. En ese contexto, cuidar y compartir su conocimiento interno no es solo una tarea administrativa, sino la clave para transformar su enorme capacidad investigativa en un motor aún más ágil de desarrollo para toda la región.</p></div>
+
+  <h3 class="subtitle reveal">¿Qué muestra nuestra caracterización?</h3>
+  <p class="reveal">En el ejercicio aplicado a cinco participantes, los productos de pregrado obtuvieron una valoración promedio de 5,0 sobre 5; el desarrollo tecnológico e innovación, 4,6; y la gestión del conocimiento, 4,4. Entre las fuentes externas se destacaron los centros de desarrollo tecnológico (4,8), las universidades (4,6) y los proveedores de tecnología (4,4). Estos resultados reflejan únicamente las respuestas de las personas participantes.</p>
+  <div class="statrow">
+    <div class="stat reveal"><strong data-count="5.0">5,0</strong><span>/5 · Productos de pregrado</span></div>
+    <div class="stat reveal" style="--d:.1s"><strong data-count="4.6">4,6</strong><span>/5 · Desarrollo tecnológico e innovación</span></div>
+    <div class="stat reveal" style="--d:.2s"><strong data-count="4.4">4,4</strong><span>/5 · Gestión del conocimiento</span></div>
+  </div>
+  <div class="actions"><button class="btn outline small" type="button" data-modal="m-caract">¿Cómo leer estas cifras?</button><button class="btn outline small" type="button" data-goto="problemas" data-scroll-to="#datos">Ver todas las cifras del diagnóstico →</button></div>
+
+  <div class="pager"><span></span><button class="btn" type="button" data-goto="innovar">Siguiente: Innovación →</button></div>
+</section>
+
+<!-- ===================== 2. INNOVACIÓN ===================== -->
+<section id="innovar" class="panel" role="tabpanel" aria-labelledby="tab-innovar" tabindex="-1">
+  <div class="meta-row"><span class="kicker">Pregunta 2</span><span class="readtime" data-readtime></span></div>
+  <h2 tabindex="-1">¿Cómo puede Univalle aprovechar estos conocimientos para innovar?</h2>
+  <p class="lead reveal">La Universidad del Valle ya tiene identificados sus conocimientos críticos y un plan para gestionarlos. Innovar consiste en convertir ese conocimiento, hoy concentrado en pocas personas, en servicios, procesos y proyectos nuevos.</p>
+
+  <h3 class="subtitle reveal">Cómo aprovechar cada conocimiento para innovar</h3>
+  <div class="acc-tools"><button class="btn outline small" type="button" data-acc-all="open" data-acc-scope="#innovar">Expandir todo</button><button class="btn outline small" type="button" data-acc-all="close" data-acc-scope="#innovar">Contraer todo</button></div>
+
+  <div class="acc open reveal" id="k1">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="k1-b" aria-expanded="true" aria-controls="k1-p"><span class="acc-num">1</span><span class="acc-title">Registro calificado y oferta de programas (conocimiento clave 1)</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="k1-p" role="region" aria-labelledby="k1-b"><div class="acc-inner"><div class="acc-content"><ul>
+      <li>Con las lecciones aprendidas, las plantillas y las observaciones recurrentes del MEN se pueden crear programas nuevos más rápido y con menos devoluciones. Eso incluye programas interdisciplinarios, virtuales o de educación continua.</li>
+      <li>Con el tablero de vencimientos se pueden anticipar renovaciones y priorizar dónde invertir.</li>
+      <li>Un ejemplo concreto es ofrecer este saber hacer como servicio de asesoría a otras instituciones de la región.</li>
+    </ul></div></div></div>
+  </div>
+  <div class="acc reveal" id="k2">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="k2-b" aria-expanded="false" aria-controls="k2-p"><span class="acc-num">2</span><span class="acc-title">Autoevaluación, acreditación y planes de mejoramiento (conocimiento clave 2)</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="k2-p" role="region" aria-labelledby="k2-b"><div class="acc-inner"><div class="acc-content"><ul>
+      <li>Los informes de pares y las lecciones de cada visita permiten diseñar modelos propios de autoevaluación y simulacros de visita con juegos de roles. Esto cubre la debilidad en simulación (2,2).</li>
+      <li>Las comunidades de práctica entre programas acreditados y programas en proceso generan ideas nuevas por el intercambio entre áreas.</li>
+    </ul></div></div></div>
+  </div>
+  <div class="acc reveal" id="k3">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="k3-b" aria-expanded="false" aria-controls="k3-p"><span class="acc-num">3</span><span class="acc-title">Información de seguimiento y calidad</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="k3-p" role="region" aria-labelledby="k3-b"><div class="acc-inner"><div class="acc-content"><ul>
+      <li>Integrar las plataformas dispersas en tableros semestrales permite decidir con datos y detectar oportunidades.</li>
+      <li>Esto conecta con el eje "<button class="term" type="button" data-modal="m-u50">Universidad 5.0</button>" del plan estratégico: analítica, transformación digital e IA aplicada a la gestión académica.</li>
+    </ul></div></div></div>
+  </div>
+  <div class="acc reveal" id="k4">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="k4-b" aria-expanded="false" aria-controls="k4-p"><span class="acc-num">4</span><span class="acc-title">Investigación y transferencia</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="k4-p" role="region" aria-labelledby="k4-b"><div class="acc-inner"><div class="acc-content"><ul>
+      <li>Con el catálogo de capacidades de los grupos y el portafolio de consultoría, la investigación se vuelve oferta de servicios para empresas y entidades públicas. Así se cierra la brecha de extensión (2,2).</li>
+      <li>Los encuentros investigadores–empresas y los casos de transferencia documentados (mínimo 5) sirven de modelo para nuevos proyectos colaborativos.</li>
+    </ul></div></div></div>
+  </div>
+  <div class="acc reveal" id="k5">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="k5-b" aria-expanded="false" aria-controls="k5-p"><span class="acc-num">5</span><span class="acc-title">Fuentes externas de conocimiento</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="k5-p" role="region" aria-labelledby="k5-b"><div class="acc-inner"><div class="acc-content"><ul>
+      <li>Hoy se aprovechan poco los competidores y los informes sectoriales (3,2). Con vigilancia del entorno y benchmarking con universidades acreditadas, la institución puede identificar tendencias y adaptar buenas prácticas.</li>
+      <li>Se pueden mantener y ampliar las alianzas con universidades y centros tecnológicos, que son las fuentes mejor valoradas.</li>
+    </ul></div></div></div>
+  </div>
+
+  <h3 class="subtitle reveal">Conexión con el plan de acción</h3>
+  <div class="stepper reveal" data-stepper>
+    <div class="stepper-nav" role="tablist" aria-label="Etapas del plan de acción">
+      <button type="button" role="tab" id="st1" aria-controls="sp1" aria-selected="true"><span class="dot">1</span>Identificar</button>
+      <button type="button" role="tab" id="st2" aria-controls="sp2" aria-selected="false" tabindex="-1"><span class="dot">2</span>Capturar</button>
+      <button type="button" role="tab" id="st3" aria-controls="sp3" aria-selected="false" tabindex="-1"><span class="dot">3</span>Organizar</button>
+      <button type="button" role="tab" id="st4" aria-controls="sp4" aria-selected="false" tabindex="-1"><span class="dot">4</span>Compartir</button>
+      <button type="button" role="tab" id="st5" aria-controls="sp5" aria-selected="false" tabindex="-1"><span class="dot">5</span>Aplicar</button>
+    </div>
+    <div class="step-pane active" id="sp1" role="tabpanel" aria-labelledby="st1"><span class="lbl">Etapa · Identificar · Aporte a la innovación</span><p>Mapa de "quién sabe qué" y benchmarking: se descubre qué saber puede convertirse en oferta nueva.</p><button class="btn small" type="button" data-step-next>Siguiente etapa →</button></div>
+    <div class="step-pane" id="sp2" role="tabpanel" aria-labelledby="st2"><span class="lbl">Etapa · Capturar · Aporte a la innovación</span><p>Casos de transferencia y lecciones aprendidas: la innovación se apoya en experiencias reales.</p><button class="btn small" type="button" data-step-next>Siguiente etapa →</button></div>
+    <div class="step-pane" id="sp3" role="tabpanel" aria-labelledby="st3"><span class="lbl">Etapa · Organizar · Aporte a la innovación</span><p>Repositorio, catálogo y portafolio: el conocimiento queda listo para reutilizarse.</p><button class="btn small" type="button" data-step-next>Siguiente etapa →</button></div>
+    <div class="step-pane" id="sp4" role="tabpanel" aria-labelledby="st4"><span class="lbl">Etapa · Compartir · Aporte a la innovación</span><p>Comunidades de práctica, rotación y simulacros: surgen ideas al cruzar áreas.</p><button class="btn small" type="button" data-step-next>Siguiente etapa →</button></div>
+    <div class="step-pane" id="sp5" role="tabpanel" aria-labelledby="st5"><span class="lbl">Etapa · Aplicar · Aporte a la innovación</span><p>Consultorías, proyectos colaborativos y medición: la idea se convierte en resultado y se retroalimenta.</p><button class="btn small" type="button" data-step-next>Volver a la primera etapa ↺</button></div>
+  </div>
+
+  <h3 class="subtitle reveal">Resultados esperados de la innovación</h3>
+  <ul class="checklist">
+    <li class="reveal">Menos reprocesos y devoluciones en registro calificado.</li>
+    <li class="reveal" style="--d:.08s">Al menos 2 proyectos colaborativos o consultorías ofertados.</li>
+    <li class="reveal" style="--d:.16s">Nuevos servicios de extensión y asesoría que diversifican los ingresos.</li>
+    <li class="reveal" style="--d:.24s">Mayor alineación con la visión institucional de calidad, excelencia y referente regional.</li>
+  </ul>
+
+  <h3 class="subtitle reveal">Conclusión</h3>
+  <div class="callout reveal"><p>La Universidad del Valle puede innovar si convierte su conocimiento experto, hoy concentrado en pocas personas (por ejemplo, 4 funcionarios de planta en la <button class="term" type="button" data-modal="m-daca">DACA</button>), en conocimiento organizado, compartido y aplicado. Debe apoyarse en su fortaleza investigativa y tecnológica para crear servicios de consultoría, procesos de calidad más ágiles y programas nuevos. Así cierra las brechas de extensión, vigilancia del entorno y aprendizaje experiencial.</p></div>
+
+  <div class="pager"><button class="btn outline" type="button" data-goto="saberes">← Conocimientos</button><button class="btn" type="button" data-goto="problemas">Siguiente: Problemas y soluciones →</button></div>
+</section>
+
+<!-- ===================== 3. PROBLEMAS Y SOLUCIONES ===================== -->
+<section id="problemas" class="panel" role="tabpanel" aria-labelledby="tab-problemas" tabindex="-1">
+  <div class="meta-row"><span class="kicker">Pregunta 3</span><span class="readtime" data-readtime></span></div>
+  <h2 tabindex="-1">¿Qué problemas puede solucionar mediante el conocimiento y la innovación?</h2>
+  <p class="lead reveal">La Universidad del Valle parte de una base sólida: el Ministerio de Educación Nacional le renovó la Acreditación Institucional en Alta Calidad por diez años, el máximo plazo que se concede a una institución de educación superior (<a href="https://www.eltiempo.com/vida/educacion/renuevan-la-acreditacion-institucional-de-alta-calidad-de-la-universidad-del-valle-por-10-anos-3344634" target="_blank" rel="noopener">El Tiempo</a>). Es un logro que respalda su calidad, pero también una responsabilidad: mantener ese nivel exige que el conocimiento detrás de cada proceso no se pierda ni se quede en pocas manos.</p>
+  <p class="reveal">Para saber cómo está hoy la universidad, aplicamos un instrumento de diagnóstico a cinco personas y lo cruzamos con su mapa de procesos y con el modelo de madurez de la gestión del conocimiento. Con esos resultados identificamos cinco problemas concretos que la gestión del conocimiento y la innovación pueden ayudar a resolver. Los presentamos como una aproximación, no como cifras oficiales de la institución.</p>
+
+  <div class="panelbox reveal" id="datos">
+    <h3>Lo que muestra el diagnóstico</h3>
+    <p class="progress-label">Valoración promedio sobre 5 · aproximación con cinco participantes, no una medición oficial. Las barras doradas señalan las oportunidades de mejora (3,2 o menos).</p>
+    <div class="bars" role="list">
+      <div class="bar-row low" role="listitem"><span>Rotación de trabajadores</span><div class="bar"><i style="--v:36"></i></div><b>1,8</b></div>
+      <div class="bar-row low" role="listitem"><span>Simulaciones o juegos de roles</span><div class="bar"><i style="--v:44"></i></div><b>2,2</b></div>
+      <div class="bar-row low" role="listitem"><span>Asesorías, consultorías y formación para la comunidad y las entidades</span><div class="bar"><i style="--v:44"></i></div><b>2,2</b></div>
+      <div class="bar-row low" role="listitem"><span>Generar soluciones a problemas típicos</span><div class="bar"><i style="--v:56"></i></div><b>2,8</b></div>
+      <div class="bar-row low" role="listitem"><span>Competidores e informes sectoriales (fuentes)</span><div class="bar"><i style="--v:64"></i></div><b>3,2</b></div>
+      <div class="bar-row low" role="listitem"><span>Construcción de conocimiento (en conjunto)</span><div class="bar"><i style="--v:64"></i></div><b>3,2</b></div>
+      <div class="bar-row" role="listitem"><span>Clientes (fuente)</span><div class="bar"><i style="--v:84"></i></div><b>4,2</b></div>
+      <div class="bar-row" role="listitem"><span>Gestión del conocimiento</span><div class="bar"><i style="--v:88"></i></div><b>4,4</b></div>
+      <div class="bar-row" role="listitem"><span>Grupos de investigación</span><div class="bar"><i style="--v:88"></i></div><b>4,4</b></div>
+      <div class="bar-row" role="listitem"><span>Proveedores de tecnología (fuente)</span><div class="bar"><i style="--v:88"></i></div><b>4,4</b></div>
+      <div class="bar-row" role="listitem"><span>Desarrollo tecnológico e innovación</span><div class="bar"><i style="--v:92"></i></div><b>4,6</b></div>
+      <div class="bar-row" role="listitem"><span>Universidades (fuente)</span><div class="bar"><i style="--v:92"></i></div><b>4,6</b></div>
+      <div class="bar-row" role="listitem"><span>Centros de desarrollo tecnológico (fuente)</span><div class="bar"><i style="--v:96"></i></div><b>4,8</b></div>
+      <div class="bar-row" role="listitem"><span>Productos de pregrado</span><div class="bar"><i style="--v:100"></i></div><b>5,0</b></div>
+    </div>
+    <div class="legend"><span><i style="background:linear-gradient(90deg,var(--gold),#f08f3c)"></i>Oportunidad de mejora</span><span><i style="background:linear-gradient(90deg,var(--cyan),var(--blue))"></i>Fortaleza percibida</span></div>
+  </div>
+
+  <div class="acc-tools"><button class="btn outline small" type="button" data-acc-all="open" data-acc-scope="#problemas">Expandir los 5 problemas</button><button class="btn outline small" type="button" data-acc-all="close" data-acc-scope="#problemas">Contraer todo</button></div>
+
+  <!-- Problema 1 -->
+  <div class="acc open reveal" id="prob1">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="prob1-b" aria-expanded="true" aria-controls="prob1-p"><span class="acc-num">1</span><span class="acc-title">Conocimiento crítico que depende de muy pocas personas</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="prob1-p" role="region" aria-labelledby="prob1-b"><div class="acc-inner"><div class="acc-content">
+      <p><span class="problem-label">El problema.</span> Los procesos de registro calificado, autoevaluación y acreditación requieren un saber muy especializado: lineamientos del CNA y del MEN, el modelo institucional, la forma de preparar informes y atender visitas de pares. Buena parte de ese saber no está escrito. Está en la experiencia de quienes han liderado esos procesos, lo que se conoce como <button class="term" type="button" data-modal="m-tacito">conocimiento tácito</button>. El diagnóstico lo confirma: el conocimiento crítico "reside en las personas", la <button class="term" type="button" data-modal="m-daca">DACA</button> cuenta con solo 4 funcionarios de planta y la matriz de riesgos señala alta rotación. En la encuesta, la rotación de trabajadores obtuvo 1,8/5, la calificación más baja de todas.</p>
+      <p>Existen manuales y procedimientos formales, pero explican el paso a paso y no capturan lo que la experiencia enseña: qué suele salir mal, a quién consultar, cómo se resolvió un caso difícil. Si una persona clave se retira, se lleva consigo años de aprendizaje. Quien llega empieza casi desde cero, en procesos con plazos exigentes, y la institución corre el riesgo de repetir errores que ya había superado.</p>
+      <p><span class="problem-label sol">La solución.</span> Convertir el saber de las personas en patrimonio de la institución, en cuatro pasos:</p>
+      <div class="steps">
+        <div class="step"><strong class="t">Capturar:</strong><p>entrevistar a quienes han liderado autoevaluaciones, renovaciones de registro y visitas de pares, y registrar las lecciones aprendidas al cierre de cada proceso.</p></div>
+        <div class="step"><strong class="t">Organizar:</strong><p>crear un "mapa de quién sabe qué", que indique quién domina cada conocimiento crítico y quién es su respaldo.</p></div>
+        <div class="step"><strong class="t">Compartir:</strong><p>diseñar una inducción para el personal nuevo y promover la formación cruzada, de modo que cada trámite importante lo conozcan al menos dos personas.</p></div>
+        <div class="step"><strong class="t">Aplicar:</strong><p>mantener manuales, guías y plantillas actualizados con lo aprendido, de manera que cualquier funcionario pueda usarlos.</p></div>
+      </div>
+      <p>Todo esto necesita un esquema de reconocimientos o incentivos para quienes documenten y compartan lo que saben.</p>
+      <div class="acc-foot"><button class="btn outline small" type="button" data-modal="m-p1">Ver cifras del diagnóstico</button></div>
+    </div></div></div>
+  </div>
+
+  <!-- Problema 2 -->
+  <div class="acc reveal" id="prob2">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="prob2-b" aria-expanded="false" aria-controls="prob2-p"><span class="acc-num">2</span><span class="acc-title">Información dispersa y difícil de controlar</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="prob2-p" role="region" aria-labelledby="prob2-b"><div class="acc-inner"><div class="acc-content">
+      <p><span class="problem-label">El problema.</span> Los avances, evidencias, cuadros maestros e indicadores de los programas están repartidos en varias plataformas y formatos. No hay un lugar único donde se pueda ver en qué estado está cada programa, cada plan de mejoramiento y cada vencimiento. Llama la atención que la tecnología no es la limitante: la percepción tecnológica es alta (desarrollo tecnológico e innovación con 4,6 cada uno, gestión del conocimiento con 4,4) y ya existen el campus virtual y la página de la <button class="term" type="button" data-modal="m-daca">DACA</button>. Lo que falta es integrarlas, porque cada dependencia registra la información a su manera y no hay una estructura común.</p>
+      <p>Las consecuencias se sienten en lo cotidiano: se gasta tiempo buscando evidencias cada vez que hay que preparar un informe, aumenta el riesgo de que una fecha de renovación pase inadvertida o de que un plan de mejoramiento quede sin seguimiento, y los directivos deciden con información incompleta.</p>
+      <p><span class="problem-label sol">La solución.</span> Un repositorio único y una plataforma integrada de la DACA:</p>
+      <div class="steps">
+        <div class="step"><strong class="t">Capturar:</strong><p>matrices estandarizadas que cada programa diligencie todos los semestres, con actas y evidencias de cumplimiento de metas.</p></div>
+        <div class="step"><strong class="t">Organizar:</strong><p>una taxonomía común (programa, factor, fecha y responsable), cuadros maestros y un tablero de vencimientos del registro calificado y la acreditación.</p></div>
+        <div class="step"><strong class="t">Compartir:</strong><p>acceso por perfil, para que cada persona vea lo que necesita sin exponer información que no le corresponde.</p></div>
+        <div class="step"><strong class="t">Aplicar:</strong><p>alertas antes de cada vencimiento, que permitan anticipar renovaciones y priorizar la inversión.</p></div>
+      </div>
+      <p>Esta solución está en línea con el objetivo estratégico de <button class="term" type="button" data-modal="m-u50">Universidad 5.0</button>, que busca incorporar transformación digital y nuevas tecnologías en los procesos. Una vez ordenada la información, se podrían explorar herramientas de analítica o inteligencia artificial para consultarla.</p>
+      <div class="acc-foot"><button class="btn outline small" type="button" data-modal="m-p2">Ver cifras del diagnóstico</button></div>
+    </div></div></div>
+  </div>
+
+  <!-- Problema 3 -->
+  <div class="acc reveal" id="prob3">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="prob3-b" aria-expanded="false" aria-controls="prob3-p"><span class="acc-num">3</span><span class="acc-title">Soluciones a problemas típicos que no se documentan</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="prob3-p" role="region" aria-labelledby="prob3-b"><div class="acc-inner"><div class="acc-content">
+      <p><span class="problem-label">El problema.</span> En cualquier proceso aparecen dificultades que se repiten: un requisito mal interpretado, un formato devuelto, un trámite que se atrasa. Cuando alguien encuentra la forma de resolverlas, esa solución rara vez queda registrada. El diagnóstico lo refleja: generar soluciones a problemas típicos obtuvo 2,8/5 y las simulaciones o juegos de roles, 2,2/5. La construcción de conocimiento fue, en conjunto, el aspecto peor calificado de la encuesta (3,2/5). El taller de madurez agrega que las lecciones aprendidas aún no se capturan de forma sistemática.</p>
+      <p>El efecto es que cada vez que surge un problema repetido, se resuelve desde cero. Eso genera reprocesos, demoras y más carga para equipos pequeños, y la calidad puede variar entre programas: unos avanzan con fluidez y otros tropiezan con las mismas piedras. El aprendizaje no se acumula y la mejora continua se hace más lenta.</p>
+      <p><span class="problem-label sol">La solución.</span> Construir una memoria institucional de lo que funciona y lo que no:</p>
+      <div class="steps">
+        <div class="step"><strong class="t">Capturar:</strong><p>un banco de "problemas frecuentes y cómo se resolvieron", que se alimente después de cada trámite o visita.</p></div>
+        <div class="step"><strong class="t">Organizar:</strong><p>guías, plantillas y listas de chequeo clasificadas por tipo de trámite y con control de versiones, para no usar documentos obsoletos.</p></div>
+        <div class="step"><strong class="t">Compartir:</strong><p>comunidades de práctica entre coordinadores de programas, donde los programas con más experiencia cuenten cómo lo lograron, y espacios de formación en el campus virtual.</p></div>
+        <div class="step"><strong class="t">Aplicar:</strong><p>simulacros de autoevaluación y de visitas de pares, con juegos de roles, cuyos hallazgos regresen al banco de soluciones.</p></div>
+      </div>
+      <div class="acc-foot"><button class="btn outline small" type="button" data-modal="m-p3">Ver cifras del diagnóstico</button></div>
+    </div></div></div>
+  </div>
+
+  <!-- Problema 4 -->
+  <div class="acc reveal" id="prob4">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="prob4-b" aria-expanded="false" aria-controls="prob4-p"><span class="acc-num">4</span><span class="acc-title">Investigación que no siempre llega a quien puede usarla</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="prob4-p" role="region" aria-labelledby="prob4-b"><div class="acc-inner"><div class="acc-content">
+      <p><span class="problem-label">El problema.</span> La investigación es una fortaleza: los grupos de investigación obtuvieron 4,4/5, entre los mejores resultados. Sin embargo, las asesorías y consultorías, y la formación para la comunidad y las entidades, apenas llegan a 2,2/5. La brecha es evidente: la universidad produce conocimiento, pero lo convierte poco en servicios y proyectos con el entorno. Como señalamos en una de nuestras actividades, no se trata solo de publicar más investigaciones, sino de lograr que el conocimiento llegue a quienes pueden utilizarlo: el sector productivo, el Estado y las comunidades.</p>
+      <p>Las causas parecen estar en la falta de canales de transferencia y en la poca conexión sistemática con las necesidades del territorio. Las consecuencias son que se desaprovecha el potencial de impacto regional que promete el objetivo "Investigación que impacta", se pierden oportunidades de alianzas y reconocimiento, y se deja de lado una posible fuente de ingresos propios, relevante para la sostenibilidad financiera.</p>
+      <p><span class="problem-label sol">La solución.</span> Una estrategia de visibilidad y transferencia del conocimiento:</p>
+      <div class="steps">
+        <div class="step"><strong class="t">Identificar:</strong><p>hacer un inventario de las capacidades y resultados de investigación aplicables, y de las necesidades de empresas, entidades públicas y organizaciones sociales de la región.</p></div>
+        <div class="step"><strong class="t">Organizar:</strong><p>un catálogo de capacidades con fichas breves, en lenguaje claro y no solo académico.</p></div>
+        <div class="step"><strong class="t">Compartir:</strong><p>divulgación digital, eventos y redes de colaboración nacionales e internacionales.</p></div>
+        <div class="step"><strong class="t">Aplicar:</strong><p>servicios de consultoría y extensión derivados de proyectos de investigación, y programas de formación para entidades y comunidades. Un punto de contacto único, tipo ventanilla de transferencia, facilitaría que quien necesite un resultado encuentre al investigador.</p></div>
+      </div>
+      <div class="acc-foot"><button class="btn outline small" type="button" data-modal="m-p4">Ver cifras del diagnóstico</button></div>
+    </div></div></div>
+  </div>
+
+  <!-- Problema 5 -->
+  <div class="acc reveal" id="prob5">
+    <h4 class="acc-h"><button class="acc-btn" type="button" id="prob5-b" aria-expanded="false" aria-controls="prob5-p"><span class="acc-num">5</span><span class="acc-title">Decisiones con poca información del entorno y seguimiento tardío</span><span class="acc-chev" aria-hidden="true"></span></button></h4>
+    <div class="acc-panel" id="prob5-p" role="region" aria-labelledby="prob5-b"><div class="acc-inner"><div class="acc-content">
+      <p><span class="problem-label">El problema.</span> La universidad se alimenta bien de fuentes cercanas a su ámbito: centros de desarrollo tecnológico (4,8), otras universidades (4,6), proveedores de tecnología (4,4) y clientes (4,2). En cambio, competidores e informes sectoriales obtuvieron 3,2/5 como fuentes de conocimiento, lo que indica poca vigilancia del entorno. A esto se suma que la información interna de seguimiento está fragmentada (problema 2), lo que retrasa las decisiones sobre renovaciones e inversión.</p>
+      <p>Con una mirada parcial, aumenta el riesgo de reaccionar tarde a cambios normativos o a tendencias de la educación superior, y de decidir con menos sustento sobre la oferta académica y los recursos. Para aspirar a ser una de las mejores universidades de América Latina, como plantea su visión, hay que compararse y anticiparse, no solo reaccionar.</p>
+      <p><span class="problem-label sol">La solución.</span> Combinar mejor información interna y externa:</p>
+      <div class="steps">
+        <div class="step"><strong class="t">Identificar:</strong><p>definir qué se debe vigilar, por ejemplo la normatividad del MEN y del CNA, las tendencias de la educación superior, los avances en inteligencia artificial y la oferta de otras universidades.</p></div>
+        <div class="step"><strong class="t">Capturar y organizar:</strong><p>un boletín periódico de vigilancia del entorno, archivado en el mismo repositorio de la DACA.</p></div>
+        <div class="step"><strong class="t">Compartir:</strong><p>tableros semestrales por perfil (facultades, programas y directivos) y reuniones donde se analicen esos datos.</p></div>
+        <div class="step"><strong class="t">Aplicar:</strong><p>usar los hallazgos para ajustar planes de mejoramiento y oferta académica, y para alimentar el Plan Estratégico de Desarrollo 2025-2035, evaluando el efecto cada semestre.</p></div>
+      </div>
+      <div class="acc-foot"><button class="btn outline small" type="button" data-modal="m-p5">Ver cifras del diagnóstico</button></div>
+    </div></div></div>
+  </div>
+
+  <h3 class="subtitle reveal">Cierre: no es solo tecnología, son personas</h3>
+  <p class="reveal">Los cinco problemas están conectados: si el conocimiento depende de pocas personas (1) y no se documentan las soluciones (3), no circula; si la información está dispersa (2), no se puede usar; y eso limita tanto la transferencia de la investigación (4) como la lectura del entorno (5).</p>
+
+  <div class="panelbox reveal">
+    <h3>Mapa de conexiones</h3>
+    <p class="progress-label">Selecciona un problema para abrir su detalle.</p>
+    <div class="flow">
+      <div class="flow-row">
+        <div class="flow-group">
+          <button class="node" type="button" data-open-acc="prob1"><b>1</b>Conocimiento que depende de pocas personas</button>
+          <button class="node" type="button" data-open-acc="prob3"><b>3</b>Soluciones que no se documentan</button>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="effect">No circula</div>
+      </div>
+      <div class="flow-row">
+        <div class="flow-group"><button class="node" type="button" data-open-acc="prob2"><b>2</b>Información dispersa</button></div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div class="effect">No se puede usar</div>
+      </div>
+      <div class="flow-down" aria-hidden="true">↓ Eso limita ↓</div>
+      <div class="flow-row">
+        <div class="flow-group"><button class="node" type="button" data-open-acc="prob4"><b>4</b>Transferencia de la investigación</button></div>
+        <span class="arrow" aria-hidden="true">+</span>
+        <div class="flow-group"><button class="node" type="button" data-open-acc="prob5"><b>5</b>Lectura del entorno</button></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="reveal">Por eso estos problemas no se resuelven con más tecnología, sino con personas que compartan y apliquen lo que saben. El <button class="term" type="button" data-modal="m-madurez">taller de madurez</button> ubicó a la Universidad del Valle en el Nivel 2 (Conciencia) en personas/organización y en el Nivel 3 (Definido) en procesos y tecnología. Esto significa que la dirección reconoce la importancia del conocimiento y ya hay procesos e infraestructura básica, pero falta lo más humano. De ahí que el plan de acción empiece por tres frentes: formación en gestión del conocimiento, roles definidos e incentivos. Con ellos, la universidad puede avanzar hacia el Nivel 4, donde la gestión del conocimiento forma parte de la estrategia general y del trabajo cotidiano.</p>
+  <div class="ladder reveal">
+    <div class="rung r1"><small>Personas / organización</small><strong>Nivel 2 · Conciencia</strong><p>Hoy</p></div>
+    <div class="rung r2"><small>Procesos y tecnología</small><strong>Nivel 3 · Definido</strong><p>Hoy</p></div>
+    <div class="rung goal"><small>Meta</small><strong>Nivel 4</strong><p>La gestión del conocimiento forma parte de la estrategia general y del trabajo cotidiano.</p></div>
+  </div>
+  <div class="chips reveal" aria-label="Tres frentes del plan de acción"><span class="chip">1 · Formación en gestión del conocimiento</span><span class="chip">2 · Roles definidos</span><span class="chip">3 · Incentivos</span></div>
+
+  <div class="pager"><button class="btn outline" type="button" data-goto="innovar">← Innovación</button><button class="btn" type="button" data-goto="beneficios">Siguiente: Beneficios →</button></div>
+</section>
+
+<!-- ===================== 4. BENEFICIOS ===================== -->
+<section id="beneficios" class="panel" role="tabpanel" aria-labelledby="tab-beneficios" tabindex="-1">
+  <div class="meta-row"><span class="kicker">Pregunta 4</span><span class="readtime" data-readtime></span></div>
+  <h2 tabindex="-1">¿Qué beneficios puede obtener para mejorar su competitividad?</h2>
+
+  <article class="article reveal">
+    <div class="tag">Artículo: Univalle a la vanguardia: Beneficios que impulsan nuestra competitividad</div>
+    <h3><span class="tag">Título sugerido:</span> Cuando compartimos lo que sabemos, ganamos todos y crece nuestra Universidad</h3>
+    <p class="lead">Dar el salto en la gestión del conocimiento no es un requisito burocrático ni una tarea adicional en la agenda; es la forma más inteligente de hacernos la vida laboral más fácil y, al mismo tiempo, mantener a la Universidad del Valle como un referente de excelencia en la educación superior.</p>
+    <p>Cuando abrimos la puerta a compartir nuestra experiencia diaria, los beneficios se sienten de inmediato en el equipo y en toda la institución:</p>
+    <div class="grid three">
+      <div class="card reveal"><div class="icon"><span>⏱️</span></div><h3>Trámites que fluyen sin tropiezos:</h3><p>Al asegurar que cada cargo crítico cuente con un compañero preparado para el relevo y que el conocimiento experto quede documentado, evitamos los afanes de última hora y los cuellos de botella en los procesos de registro calificado y acreditación.</p></div>
+      <div class="card reveal" style="--d:.1s"><div class="icon"><span>🧠</span></div><h3>Tiempo mejor invertido:</h3><p>Al tener a la mano soluciones probadas y saber exactamente quién es el experto en cada tema, dejamos de desgastarnos resolviendo dos veces el mismo problema y ganamos agilidad para enfocarnos en proyectos de mayor impacto.</p></div>
+      <div class="card reveal" style="--d:.2s"><div class="icon"><span>🚀</span></div><h3>Liderazgo rumbo a la Universidad 5.0:</h3><p>Cada buena práctica que documentamos nos acerca a las metas de calidad y transformación del <button class="term" type="button" data-modal="m-ped">PED 2025-2035</button>, demostrando que nuestra mayor ventaja competitiva no está solo en la tecnología, sino en el talento humano que la respalda.</p></div>
+    </div>
+  </article>
+
+  <div class="cta reveal">
+    <h3>¡Tu experiencia es el motor de este cambio!</h3>
+    <p>Este proyecto solo cobra vida contigo. Te invitamos a que seas protagonista activo: si tienes experiencia en un proceso, anímate a abrir espacio para enseñar, documentar tus trucos y guiar a tus compañeros; y si estás aprendiendo o enfrentando nuevos retos, acércate con curiosidad, pregunta, consulta el mapa de expertos y aprópiate de ese saber. En Univalle, enseñar y aprender es tarea de todos.</p>
+  </div>
+
+  <div class="pager"><button class="btn outline" type="button" data-goto="problemas">← Problemas y soluciones</button><button class="btn" type="button" data-goto="cambios">Siguiente: Cambios esperados →</button></div>
+</section>
+
+<!-- ===================== 5. CAMBIOS ESPERADOS ===================== -->
+<section id="cambios" class="panel" role="tabpanel" aria-labelledby="tab-cambios" tabindex="-1">
+  <div class="meta-row"><span class="kicker">Pregunta 5</span><span class="readtime" data-readtime></span></div>
+  <h2 tabindex="-1">¿Qué cambios positivos se esperan en la organización?</h2>
+  <p class="lead reveal">Con la implementación de estas propuestas se espera que la Universidad del Valle avance hacia una cultura organizacional basada en el aprendizaje continuo, la colaboración y la innovación.</p>
+  <div class="grid three">
+    <article class="card reveal"><div class="icon"><span>🗂️</span></div><h3>Información y procesos</h3><p>Se espera contar con información más organizada, procesos administrativos más eficientes, funcionarios con mayores oportunidades de aprendizaje y una mejor articulación entre las dependencias académicas y administrativas.</p></article>
+    <article class="card reveal" style="--d:.1s"><div class="icon"><span>🔭</span></div><h3>Capacidad institucional</h3><p>Asimismo, se busca fortalecer la capacidad institucional para anticiparse a los cambios del entorno, responder a las necesidades de la sociedad y mantener sus estándares de calidad.</p></article>
+    <article class="card reveal" style="--d:.2s"><div class="icon"><span>🏅</span></div><h3>Visión institucional</h3><p>Estos resultados contribuirían al cumplimiento de la visión institucional de consolidarse como una universidad incluyente, reconocida por sus altos estándares de calidad y excelencia, y referente para el desarrollo regional.</p></article>
+  </div>
+  <div class="callout reveal"><p><strong>En conclusión,</strong> el conocimiento y la innovación deben convertirse en herramientas permanentes de transformación institucional. La Universidad del Valle cuenta con capacidades importantes para avanzar en este propósito; el reto está en lograr que el conocimiento no permanezca únicamente en las personas o en documentos aislados, sino que circule, se comparta y se convierta en soluciones que generen valor para toda la comunidad universitaria.</p></div>
+  <div class="quote reveal"><strong>Reflexión final:</strong> El verdadero valor del conocimiento no está solamente en tenerlo, sino en compartirlo, aplicarlo y transformarlo en oportunidades de crecimiento y mejoramiento.</div>
+  <div class="mascot-tip reveal"><img class="kai-img" data-kai src="assets/img/mascota_colibri.png" alt="" width="92" height="92"><p><strong>El cambio se construye en equipo.</strong><br>Cuando el conocimiento circula, la experiencia individual se convierte en capacidad colectiva. KAI nos recuerda que aprender, compartir y transformar es un ciclo continuo.</p></div>
+  <div class="pager"><button class="btn outline" type="button" data-goto="beneficios">← Beneficios</button><button class="btn" type="button" data-goto="inicio">Volver al inicio ↺</button></div>
+</section>
+</main>
+
+<!-- ===================== PIE ===================== -->
+<footer>
+  <div class="footerinner">
+    <div><h3>UNIVALLE · Conocimiento que transforma</h3><p>Blog académico sobre gestión del conocimiento, innovación y mejoramiento institucional.</p><p class="small">Especialización en Gerencia de Proyectos – UNIMINUTO<br>Asignatura: Gerencia del Conocimiento y la Tecnología<br>Tutor: Juan Carlos Echeverry Díaz<br>Santiago de Cali, noviembre de 2026</p></div>
+    <div><h3>Elaborado por el Grupo 9</h3><ul class="team-list"><li>Vanessa Ayala Loaiza</li><li>Lina Ximena Ramírez García</li><li>Lina Vanessa Restrepo Pineda</li><li>Keila Yajaira Rodríguez Delgado</li><li>Paula Andrea Vallejo Oliveros</li></ul></div>
+  </div>
+  <div class="footerinner second">
+    <div><h3 id="refs-h">Referencias bibliográficas</h3>
+      <p class="small">Selecciona «Ver ficha» para consultar los datos de cada referencia y copiar la cita.</p>
+      <ol class="refs small" aria-labelledby="refs-h">
+        <li data-type="Trabajo académico" data-author="Grupo 9" data-year="2026"><span class="ref-text">Grupo 9. (2026). <em>Análisis de caracterización de gestión del conocimiento – Universidad del Valle.</em> Instrumento de caracterización aplicado a cinco participantes, 22 de noviembre de 2026.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+        <li data-type="Trabajo académico" data-author="Grupo 9" data-year="2026"><span class="ref-text">Grupo 9. (2026). <em>Diagnóstico y propuesta de fortalecimiento de la gestión del conocimiento en la Universidad del Valle.</em> Actividades académicas de Gerencia del Conocimiento y la Tecnología.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+        <li data-type="Libro" data-author="Nonaka, I., &amp; Takeuchi, H." data-year="1995"><span class="ref-text">Nonaka, I., &amp; Takeuchi, H. (1995). <em>The knowledge-creating company: How Japanese companies create the dynamics of innovation.</em> Oxford University Press.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+        <li data-type="Recurso web institucional" data-author="Oficina de Planeación y Desarrollo Institucional, Universidad del Valle" data-year="2018"><span class="ref-text">Oficina de Planeación y Desarrollo Institucional, Universidad del Valle. (2018). <em>Procesos, formatos y mejoramiento.</em> <a href="https://planeacion.univalle.edu.co/procesos-formatos-y-mejoramiento" target="_blank" rel="noopener">Consultar recurso</a>.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+        <li data-type="Recurso web institucional" data-author="Universidad del Valle" data-year="2015"><span class="ref-text">Universidad del Valle. (2015). <em>Misión institucional.</em> <a href="https://www.univalle.edu.co/la-universidad/acerca-de-univalle/mision" target="_blank" rel="noopener">Consultar recurso</a>.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+        <li data-type="Recurso web institucional" data-author="Universidad del Valle" data-year="2015"><span class="ref-text">Universidad del Valle. (2015). <em>Visión institucional.</em> <a href="https://www.univalle.edu.co/la-universidad/acerca-de-univalle/vision" target="_blank" rel="noopener">Consultar recurso</a>.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+        <li data-type="Recurso web institucional" data-author="Oficina de Planeación y Desarrollo Institucional, Universidad del Valle" data-year="2025"><span class="ref-text">Universidad del Valle. (2025). <em>Línea de tiempo: Univalle al Futuro – Plan Estratégico de Desarrollo 2025–2035.</em> Oficina de Planeación y Desarrollo Institucional. <a href="https://ped.univalle.edu.co/linea-de-tiempo-univalle-al-futuro" target="_blank" rel="noopener">Consultar recurso</a>.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+        <li data-type="Noticia (fuente citada en el texto)" data-author="El Tiempo" data-year="s. f."><span class="ref-text">El Tiempo. <em>Renuevan la acreditación institucional de alta calidad de la Universidad del Valle por 10 años.</em> <a href="https://www.eltiempo.com/vida/educacion/renuevan-la-acreditacion-institucional-de-alta-calidad-de-la-universidad-del-valle-por-10-anos-3344634" target="_blank" rel="noopener">Consultar recurso</a>.</span><button class="btn small" type="button" data-ref>Ver ficha</button></li>
+      </ol></div>
+    <div><h3>Recursos institucionales</h3><ul class="small">
+      <li><a href="https://www.univalle.edu.co" target="_blank" rel="noopener">Universidad del Valle</a></li>
+      <li><a href="https://planeacion.univalle.edu.co/procesos-formatos-y-mejoramiento" target="_blank" rel="noopener">Procesos, formatos y mejoramiento</a></li>
+      <li><a href="https://ped.univalle.edu.co" target="_blank" rel="noopener">Plan Estratégico de Desarrollo 2025–2035</a></li>
+    </ul></div>
+  </div>
+</footer>
+
+<!-- ===================== KAI (widget flotante) ===================== -->
+<div class="kai-widget is-hidden" id="kaiWidget">
+  <button class="kai-btn" id="kaiBtn" type="button" aria-label="KAI, el colibrí del conocimiento. Toca para recibir un consejo">
+    <img class="kai-img" data-kai src="assets/img/mascota_colibri.png" alt="" width="70" height="70">
+  </button>
+  <div class="kai-bubble" id="kaiBubble" role="status" aria-live="polite"><span class="who">KAI dice</span><span class="txt"></span><button class="kai-mute" type="button" id="kaiMute">Silenciar consejos</button><button class="x" type="button" aria-label="Cerrar mensaje">×</button></div>
+</div>
+<button class="to-top" id="toTop" type="button" aria-label="Volver al inicio de la página">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ===================== PLANTILLAS DE MODALES ===================== -->
+<div hidden>
+<template id="m-kai">
+  <span class="tag">Mascota</span>
+  <h3 class="modal-title">KAI, el colibrí del conocimiento</h3>
+  <p style="text-align:center"><img class="kai-img" data-kai src="assets/img/mascota_colibri.png" alt="Colibrí robótico, mascota del blog" width="170" height="170" style="max-width:170px"></p>
+  <p>KAI representa agilidad para aprender, transformación para mejorar y conocimiento para conectar ideas.</p>
+  <blockquote>“Aprender, compartir y transformar”</blockquote>
+  <p>Toca a KAI en cualquier momento para recibir un consejo relacionado con la gestión del conocimiento y la innovación.</p>
+</template>
+<template id="m-caract">
+  <span class="tag">Metodología</span>
+  <h3 class="modal-title">¿Cómo leer estas cifras?</h3>
+  <p>El ejercicio corresponde al Proceso de Formación Integral, subproceso Gestión de los Programas Académicos.</p>
+  <blockquote>La caracterización citada en este blog corresponde a cinco participantes y debe leerse como una aproximación académica, no como una medición oficial de toda la Universidad.</blockquote>
+  <p>Las valoraciones se expresan en una escala de 1 a 5 y reflejan únicamente las respuestas de las personas participantes.</p>
+</template>
+<template id="m-tacito">
+  <span class="tag">Concepto</span>
+  <h3 class="modal-title">Conocimiento tácito</h3>
+  <p>Buena parte del saber especializado de los procesos de registro calificado, autoevaluación y acreditación no está escrito: está en la experiencia de quienes han liderado esos procesos.</p>
+  <blockquote>Los manuales y procedimientos formales explican el paso a paso, pero no capturan lo que la experiencia enseña: qué suele salir mal, a quién consultar, cómo se resolvió un caso difícil.</blockquote>
+  <p>Por eso la propuesta es convertir ese saber en patrimonio de la institución: capturar, organizar, compartir y aplicar.</p>
+</template>
+<template id="m-daca">
+  <span class="tag">Glosario</span>
+  <h3 class="modal-title">DACA</h3>
+  <p><strong>Dirección de Autoevaluación y Calidad Académica.</strong></p>
+  <dl><dt>Personal</dt><dd>Solo 4 funcionarios de planta.</dd><dt>Riesgo</dt><dd>La matriz de riesgos señala alta rotación.</dd><dt>Tecnología</dt><dd>Ya existen el campus virtual y la página de la DACA; falta integrarlas.</dd></dl>
+  <div class="modal-actions"><button class="btn small" type="button" data-goto="problemas" data-open-acc="prob2">Ver la solución propuesta →</button></div>
+</template>
+<template id="m-u50">
+  <span class="tag">Glosario</span>
+  <h3 class="modal-title">Universidad 5.0</h3>
+  <p>Concepto hacia el cual la propia institución proyecta su apuesta por adaptar la formación a nuevas realidades digitales.</p>
+  <blockquote>Objetivo estratégico que busca incorporar transformación digital y nuevas tecnologías en los procesos: analítica, transformación digital e IA aplicada a la gestión académica.</blockquote>
+  <p>Una vez ordenada la información, se podrían explorar herramientas de analítica o inteligencia artificial para consultarla.</p>
+</template>
+<template id="m-ped">
+  <span class="tag">Glosario</span>
+  <h3 class="modal-title">PED 2025-2035</h3>
+  <p><strong>Plan Estratégico de Desarrollo 2025–2035</strong> de la Universidad del Valle.</p>
+  <p>Cada buena práctica documentada acerca a la institución a las metas de calidad y transformación del plan, y sus hallazgos alimentan su ejecución.</p>
+  <div class="modal-actions"><a class="btn small" href="https://ped.univalle.edu.co" target="_blank" rel="noopener">Abrir sitio del PED ↗</a></div>
+</template>
+<template id="m-madurez">
+  <span class="tag">Modelo</span>
+  <h3 class="modal-title">Taller de madurez en gestión del conocimiento</h3>
+  <dl><dt>Nivel 2 · Conciencia</dt><dd>Personas / organización.</dd><dt>Nivel 3 · Definido</dt><dd>Procesos y tecnología.</dd><dt>Meta · Nivel 4</dt><dd>La gestión del conocimiento forma parte de la estrategia general y del trabajo cotidiano.</dd></dl>
+  <p>La dirección reconoce la importancia del conocimiento y ya hay procesos e infraestructura básica, pero falta lo más humano: formación, roles definidos e incentivos.</p>
+</template>
+<template id="m-p1">
+  <span class="tag">Problema 1 · Cifras</span>
+  <h3 class="modal-title">Conocimiento crítico que depende de muy pocas personas</h3>
+  <div class="bars"><div class="bar-row low"><span>Rotación de trabajadores</span><div class="bar"><i style="--v:36"></i></div><b>1,8</b></div></div>
+  <dl><dt>DACA</dt><dd>4 funcionarios de planta.</dd><dt>Riesgo</dt><dd>Alta rotación señalada en la matriz de riesgos.</dd></dl>
+  <p class="small" style="color:var(--muted)">Valoración promedio sobre 5 · cinco participantes.</p>
+</template>
+<template id="m-p2">
+  <span class="tag">Problema 2 · Cifras</span>
+  <h3 class="modal-title">Información dispersa y difícil de controlar</h3>
+  <div class="bars">
+    <div class="bar-row"><span>Desarrollo tecnológico e innovación</span><div class="bar"><i style="--v:92"></i></div><b>4,6</b></div>
+    <div class="bar-row"><span>Gestión del conocimiento</span><div class="bar"><i style="--v:88"></i></div><b>4,4</b></div>
+  </div>
+  <p>La tecnología no es la limitante: lo que falta es integrarla bajo una estructura común.</p>
+  <p class="small" style="color:var(--muted)">Valoración promedio sobre 5 · cinco participantes.</p>
+</template>
+<template id="m-p3">
+  <span class="tag">Problema 3 · Cifras</span>
+  <h3 class="modal-title">Soluciones a problemas típicos que no se documentan</h3>
+  <div class="bars">
+    <div class="bar-row low"><span>Simulaciones o juegos de roles</span><div class="bar"><i style="--v:44"></i></div><b>2,2</b></div>
+    <div class="bar-row low"><span>Generar soluciones a problemas típicos</span><div class="bar"><i style="--v:56"></i></div><b>2,8</b></div>
+    <div class="bar-row low"><span>Construcción de conocimiento (en conjunto)</span><div class="bar"><i style="--v:64"></i></div><b>3,2</b></div>
+  </div>
+  <p>La construcción de conocimiento fue, en conjunto, el aspecto peor calificado de la encuesta.</p>
+  <p class="small" style="color:var(--muted)">Valoración promedio sobre 5 · cinco participantes.</p>
+</template>
+<template id="m-p4">
+  <span class="tag">Problema 4 · Cifras</span>
+  <h3 class="modal-title">Investigación que no siempre llega a quien puede usarla</h3>
+  <div class="bars">
+    <div class="bar-row"><span>Grupos de investigación</span><div class="bar"><i style="--v:88"></i></div><b>4,4</b></div>
+    <div class="bar-row low"><span>Asesorías, consultorías y formación para la comunidad y las entidades</span><div class="bar"><i style="--v:44"></i></div><b>2,2</b></div>
+  </div>
+  <p>La brecha es evidente: la universidad produce conocimiento, pero lo convierte poco en servicios y proyectos con el entorno.</p>
+  <p class="small" style="color:var(--muted)">Valoración promedio sobre 5 · cinco participantes.</p>
+</template>
+<template id="m-p5">
+  <span class="tag">Problema 5 · Cifras</span>
+  <h3 class="modal-title">Decisiones con poca información del entorno y seguimiento tardío</h3>
+  <div class="bars">
+    <div class="bar-row"><span>Centros de desarrollo tecnológico</span><div class="bar"><i style="--v:96"></i></div><b>4,8</b></div>
+    <div class="bar-row"><span>Otras universidades</span><div class="bar"><i style="--v:92"></i></div><b>4,6</b></div>
+    <div class="bar-row"><span>Proveedores de tecnología</span><div class="bar"><i style="--v:88"></i></div><b>4,4</b></div>
+    <div class="bar-row"><span>Clientes</span><div class="bar"><i style="--v:84"></i></div><b>4,2</b></div>
+    <div class="bar-row low"><span>Competidores e informes sectoriales</span><div class="bar"><i style="--v:64"></i></div><b>3,2</b></div>
+  </div>
+  <p class="small" style="color:var(--muted)">Valoración promedio sobre 5 · cinco participantes.</p>
+</template>
+</div>
+
+<!-- Scripts clásicos (funcionan al abrir el HTML con doble clic, sin servidor) -->
+<script src="js/utils.js"></script>
+<script src="js/tabs.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/kai.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
